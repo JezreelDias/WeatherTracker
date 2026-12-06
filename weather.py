@@ -109,7 +109,7 @@ current_time = current_data["current"]["time"]
 log_df = pd.DataFrame({
     "date": [str(today)],
     "time": [current_time],
-    "temperature_2m": [current_temp],
+    "temperature_2m": [temp_c],
     "temp_f": [temp_f]
 })
 
