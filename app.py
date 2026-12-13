@@ -7,7 +7,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("My City Temperature Dashboard")
+st.title("Yosemite Temperature Dashboard")
 st.caption("All temperatures are shown in degrees Fahrenheit (°F).")
 
 
